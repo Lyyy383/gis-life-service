@@ -8,13 +8,14 @@ backgroundColor = "#FAFAFA"   # 浅色背景
 secondaryBackgroundColor = "#E3F2FD"
 textColor = "#212121"
 font = "sans serif"
-
-[server]
+#[server]
 # 本地开发端口（与 Streamlit 默认 8501 一致）
-port = 8501
-address = "localhost"
+#port = 8501
+#address = "localhost"
 # 运行时浏览器自动打开
-runOnSave = true
+#runOnSave = true
+
+
 
 [browser]
 gatherUsageStats = false       # 禁用统计收集（避免额外网络请求）
