@@ -1,0 +1,23 @@
+# .streamlit/config.toml — Streamlit 全局配置（成员二创建）
+# 来源：Streamlit 官方文档。仅存放前端展示相关配置。
+# API Key 不在此文件中配置（需求报告 1.4 节禁止 Key 进源码/仓库）。
+
+[theme]
+primaryColor = "#1565C0"      # 主色：深蓝，突出 GIS 专业感
+backgroundColor = "#FAFAFA"   # 浅色背景
+secondaryBackgroundColor = "#E3F2FD"
+textColor = "#212121"
+font = "sans serif"
+
+[server]
+# 本地开发端口（与 Streamlit 默认 8501 一致）
+port = 8501
+address = "localhost"
+# 运行时浏览器自动打开
+runOnSave = true
+
+[browser]
+gatherUsageStats = false       # 禁用统计收集（避免额外网络请求）
+
+# [app] 段无有效配置项 — Streamlit 1.45 不支持 showErrorDetails 等字段
+# 如需隐藏 footer/header，可在各页面 render() 中用 st.markdown + CSS 处理
